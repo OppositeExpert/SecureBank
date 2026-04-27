@@ -83,3 +83,5 @@ python backend/app.py
 ```bash
 streamlit run "frontend/_🏠_Dashboard.py"
 ```
+
+Developed as part of the Information Security Lab, 5th Semester.
